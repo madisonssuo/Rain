@@ -1,10 +1,31 @@
 <!DOCTYPE html>
 <html>
+<head>
+    <meta charset="UTF-8">
+    <title>极简白噪音</title>
+    <style>
+        body { font-family: sans-serif; background: #1a1a2e; color: #e2e2e2; display: flex; justify-content: center; align-items: center; height: 100vh; margin: 0; }
+        .container { text-align: center; background: #16213e; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.5); }
+        .sound-item { margin: 20px 0; }
+        label { display: block; margin-bottom: 10px; font-size: 0.9rem; color: #999; }
+        audio { filter: invert(100%) hue-rotate(180deg) brightness(1.5); width: 250px; } /* 让播放器适配深色模式 */
+    </style>
+</head>
 <body>
-    <h3>白噪音专注工具</h3>
-    <audio controls loop>
-        <source src="https://soundjay.com" type="audio/mpeg">
-    </audio>
-    <p>点击播放下雨声...</p>
+    <div class="container">
+        <h3>🌧️ 专注空间</h3>
+        
+        <div class="sound-item">
+            <label>城市雨声</label>
+            <audio controls loop src="https://soundjay.com"></audio>
+        </div>
+
+        <div class="sound-item">
+            <label>壁炉篝火</label>
+            <audio controls loop src="https://soundjay.com"></audio>
+        </div>
+
+        <p style="font-size: 0.8rem; color: #666;">戴上耳机，开始高效的一天</p>
+    </div>
 </body>
 </html>
